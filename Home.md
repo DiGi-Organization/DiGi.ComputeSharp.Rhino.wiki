@@ -1,5 +1,3 @@
-# DiGi.ComputeSharp.Rhino Wiki
-
 GPU-accelerated geometric operations, calculations, and mathematical solvers optimized for Rhino CAD document coordinates and structures.
 
 * **Target Framework:** `net10.0-windows`
